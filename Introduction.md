@@ -20,12 +20,12 @@ We are identifying and implementing a data collection system to collect reported
 
 ## Project Deliverables: 
 * Reporting Mechanism - Initial data capture system (Ushahidi) to capture essential data points.
-*Case management tool (likely CommCare) to gather and aggregate more details around evictions and demolitions.
-*Database linking the initial data capture system and the case management tool and store the aforementioned systems
-*Webpage to display aggregated information
-*Dashboard to display aggregated information
-*Manual for the Social Justice Coalition (This guide) to maintain the aforementioned tools
-*Research report and visualizations using historical and any newly collected information around evictions and demolitions in Cape Town
+* Case management tool (likely CommCare) to gather and aggregate more details around evictions and demolitions.
+* Database linking the initial data capture system and the case management tool and store the aforementioned systems
+* Webpage to display aggregated information
+* Dashboard to display aggregated information
+* Manual for the Social Justice Coalition (This guide) to maintain the aforementioned tools
+* Research report and visualizations using historical and any newly collected information around evictions and demolitions in Cape Town
 
 PROJECT DETAILS:
 
