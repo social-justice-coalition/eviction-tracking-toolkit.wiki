@@ -143,7 +143,7 @@ This is new information that the system will attempt to generate.
 * Injuries/resistance
 * Verbal consent / script / guide
 
-# Handoff and training for communities and NGOs 
+# 4. Handoff and training for communities and NGOs 
 This is the final phase which aims to enhance project sustainability.
 
 {INSERT VIDEOS AND GUIDES HERE}
