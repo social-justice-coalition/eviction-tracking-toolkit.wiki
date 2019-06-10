@@ -1,5 +1,3 @@
-Welcome to the eviction-tracking wiki!
-
 ## Table of Contents
 
 1. to
