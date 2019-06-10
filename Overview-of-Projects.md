@@ -58,7 +58,7 @@ This is new information that the system will attempt to generate.
 
 ## Data Capture: Expanded Report / In Situ Capture
 
-###Fields
+### Fields
 
 * Community Name
 * Were you removed or are you under threat of removal?
