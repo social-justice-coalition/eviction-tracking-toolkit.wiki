@@ -4,7 +4,7 @@ Welcome to the eviction-tracking wiki!
 
 Anti-eviction reporting, tracking, and mapping system built for a coalition of nonprofits in Cape Town, South Africa.
 
-# Context
+## Context
 
 Over 400 informal settlements accommodate upwards of 150,000 households who are suffering from high levels of unemployment, poor service delivery, and violent crime. In 2018, an unprecedented 20,000 and counting housing evictions and demolitions (primarily on state-owned land) occurred in Cape Town. These actions, however, are poorly documented.
 
@@ -15,17 +15,17 @@ The evictions and demolitions are generally carried out by the Anti Land-Invasio
 ## Project Objectives:     
 To create a reporting mechanism to capture information on evictions and demolitions in informal settlements using mobile technology but not necessarily smartphone/ app. Additionally, there is a demonstrated need to monitor and track outcomes, so a component of the system will include this functionality.
 
-Project Scope: 
+## Project Scope: 
 We are identifying and implementing a data collection system to collect reported information about informal settlement evictions and demolitions and monitor eviction constituents over time.
 
-Project Deliverables: 
-Reporting Mechanism - Initial data capture system (likely Ushahidi) to capture essential data points
-Case management tool (likely CommCare) to gather and aggregate more details around evictions and demolitions
-Database linking the initial data capture system and the case management tool and store the aforementioned systems
-Webpage to display aggregated information
-Dashboard to display aggregated information
-Manual for the Social Justice Coalition (SJC) to maintain the aforementioned tools
-Research report and visualizations using historical and any newly collected information around evictions and demolitions in Cape Town
+## Project Deliverables: 
+* Reporting Mechanism - Initial data capture system (Ushahidi) to capture essential data points.
+*Case management tool (likely CommCare) to gather and aggregate more details around evictions and demolitions.
+*Database linking the initial data capture system and the case management tool and store the aforementioned systems
+*Webpage to display aggregated information
+*Dashboard to display aggregated information
+*Manual for the Social Justice Coalition (This guide) to maintain the aforementioned tools
+*Research report and visualizations using historical and any newly collected information around evictions and demolitions in Cape Town
 
 PROJECT DETAILS:
 
