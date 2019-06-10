@@ -1,21 +1,12 @@
+# 1. Historical Data Analysis
 
-
-
-
-
-
-
-
-
-Exclusions:
-
-
-Description of Data:
-
-Phase A - Historical Data Analysis
 Part 1: This is existing information that we are currently trying to access through public court documents.
-In this part, we will gather the historical data from websites of high counts. Make the cases’ record to reportable data in a structured way. a Used BeautifulSoup package of python to scrape the eviction cases in 2018 and found out the cases about “Occupier” (it is because using the keyword - “eviction” may gather some unrelative cases), and used SpaCy and Regex packages to extract the following information. 
-However, some information is hard to be extracted by the automatic way due to the unstructured data. So these data will be gathered by hand. In addition, some information cannot be found at all in the cases, like ID, phone number, income, disability and so on. So for these data, we may not add it as a column of the dataset.
+In this part, we will gather the historical data from websites of high counts. Make the cases’ record to reportable data in a structured way. We used BeautifulSoup package of python to scrape the eviction cases in 2018 and found out the cases about “Occupier” (it is because using the keyword - “eviction” may gather some unrelative cases), and used SpaCy and Regex packages to extract the following information. 
+
+However, some information is difficult to extract through the automatic way due to the unstructured data. So these data will be gathered by hand. In addition, some information cannot be found at all in the cases, like ID, phone number, income, disability and so on. So for these data, we may not add it as a column of the dataset. This is an ongoing project and will continue development moving forward.
+
+### Fields
+
 Case #
 ERF #
 Date
@@ -42,17 +33,19 @@ Tenure period
 Court info/ judges
 Previous residence
  
-Part 2: Spatial analysis through historical aerial image of Khayelitsha
+# 2. Spatial analysis through historical aerial image of Khayelitsha
 
 With aerial images captured across 2015-2019, a supervised classification was conducted through ERDAS IMAGINE. The classified rasters which encompass classifications including “Formal”, “Informal”, “Green”, “Bare”, “Road”, and “Noise” were further refined and analyzed using ArcGIS to generate a heatmap of informal settlements. The maps will enable SJC researchers to identify the evolution and transition of informal settlements hot spots. This knowledge will contribute to SJC’s community workshops which aim to raise residents’ awareness of their housing rights. The maps will also add on the scant of spatial analysis of Khayelitsha. Given the last regional census was conducted around a decade ago, this analysis will renew the knowledge of the spatial distribution and density change of informal settlements over the past 5 years.
 
-Part 3: Integrating court case information into a city-wide map
+# 3: Integrating court case information into a city-wide map
 
 With the addresses and related information scrapped through court cases, a geodatabase will be built which will contribute to historical eviction cases repository. Spatial analysis tailored to specific legal or research purposes can be achieved using this geodatabase. It can be passed to NGOs with GIS specialists for online showcasing and future updating. 
 
-Phase B - Data Capture
-This is new information that our tool(s) / system will attempt to generate
-B1- Initial Report / Remote Capture
+## Data Capture: Initial Report / Remote Capture
+This is new information that the system will attempt to generate.
+
+### Fields
+
 Name
 Contact info
 Location (Address if available)
@@ -63,7 +56,10 @@ Geolocation
 Photo or video of eviction 
 Officials/State vehicle information or photo
 
-B2 - Expanded Report / In Situ Capture
+## Data Capture: Expanded Report / In Situ Capture
+
+###Fields
+
 Community Name
 Were you removed or are you under threat of removal?
 Were you served any paper work?
@@ -167,7 +163,7 @@ Community leaders could have one smartphone, according to host
 Known Key Competitors or Peer Organizations:
 Consider related work or previously known solutions (if applicable):
 No known competitors.
-There are peer organizations who may adopt our tool as well in collaboration to get an idea of evictions and forced removals on a larger scale. We have been in contact with Ndifuna Ukwaz, some occupations in the area as well as community associations who could benefit from our work.
+There are peer organizations who may adopt our tool as well in collaboration to get an idea of evictions and forced removals on a larger scale. We have been in contact with Ndifuna Ukwazi, some occupations in the area as well as community associations who could benefit from our work.
 
 Initial Risks: 
 Mismanagement of sensitive information
