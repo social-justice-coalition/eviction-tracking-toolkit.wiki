@@ -27,7 +27,7 @@ We are identifying and implementing a data collection system to collect reported
 * Manual for the Social Justice Coalition (this guide) to maintain the aforementioned tools
 * Research report and visualizations using historical and any newly collected information around evictions and demolitions in Cape Town
 
-Stakeholders:
+## Stakeholders:
 * Social Justice Coalition ([http://sjc.org.za/](http://sjc.org.za/)
 * Sister Organizations also working on evictions
     * Ndifuna Ukwazi ([http://nu.org.za/](http://nu.org.za/))
