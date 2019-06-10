@@ -24,5 +24,5 @@ We are identifying and implementing a data collection system to collect reported
 * Database linking the initial data capture system and the case management tool and store the aforementioned systems
 * Webpage to display aggregated information
 * Dashboard to display aggregated information
-* Manual for the Social Justice Coalition (This guide) to maintain the aforementioned tools
+* Manual for the Social Justice Coalition (this guide) to maintain the aforementioned tools
 * Research report and visualizations using historical and any newly collected information around evictions and demolitions in Cape Town
