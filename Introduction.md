@@ -31,7 +31,7 @@ We are identifying and implementing a data collection system to collect reported
 * Social Justice Coalition ([http://sjc.org.za/](http://sjc.org.za/))
 * Sister Organizations also working on evictions
     * Ndifuna Ukwazi ([http://nu.org.za/](http://nu.org.za/))
-    * Reclaim the City [http://reclaimthecity.org.za/](http://reclaimthecity.org.za/)
-    * OpenUp [https://openup.org.za/](https://openup.org.za/)
+    * Reclaim the City ([http://reclaimthecity.org.za/](http://reclaimthecity.org.za/))
+    * OpenUp ([https://openup.org.za/](https://openup.org.za/))
 * Community members
 
