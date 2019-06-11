@@ -1,6 +1,6 @@
 Welcome to the eviction-tracking wiki!
 
-Table of Contents:
+## Table of Contents:
 
 1. to
 2. be
