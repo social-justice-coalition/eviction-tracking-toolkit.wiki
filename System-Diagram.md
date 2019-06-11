@@ -1,1 +1,1 @@
-[[/images/SJC-APP-DIAGRAM]]
+[[images/SJC-APP-DIAGRAM.png]]
