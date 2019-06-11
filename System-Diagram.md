@@ -1,4 +1,4 @@
-# Diagram
+## Diagram
 
 [[images/SJC-APP-DIAGRAM.png]]
 
