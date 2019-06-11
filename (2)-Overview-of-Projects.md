@@ -41,6 +41,8 @@ With aerial images captured across 2015-2019, a supervised classification was co
 
 With the addresses and related information scrapped through court cases, a geodatabase will be built which will contribute to historical eviction cases repository. Spatial analysis tailored to specific legal or research purposes can be achieved using this geodatabase. It can be passed to NGOs with GIS specialists for online showcasing and future updating. 
 
+# 4: Eviction Tracking and Monitoring System
+
 ## Data Capture: Initial Report / Remote Capture
 This is new information that the system will attempt to generate.
 
@@ -143,7 +145,7 @@ This is new information that the system will attempt to generate.
 * Injuries/resistance
 * Verbal consent / script / guide
 
-# 4. Handoff and training for communities and NGOs 
+# 5. Handoff and training for communities and NGOs 
 This is the final phase which aims to enhance project sustainability.
 
 {INSERT VIDEOS AND GUIDES HERE}
