@@ -1,1 +1,1 @@
-{ INSERT IMAGE HERE }
+[[/images/SJC-APP-DIAGRAM]]
