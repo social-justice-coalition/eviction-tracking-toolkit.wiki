@@ -1,0 +1,1 @@
+[[images/SJC-APP-DIAGRAM-PHASE-2.png]]
