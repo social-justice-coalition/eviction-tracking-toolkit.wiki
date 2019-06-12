@@ -37,11 +37,7 @@ However, some information is difficult to extract through the automatic way due 
 
 With aerial images captured across 2015-2019, a supervised classification was conducted through ERDAS IMAGINE. The classified rasters which encompass classifications including “Formal”, “Informal”, “Green”, “Bare”, “Road”, and “Noise” were further refined and analyzed using ArcGIS to generate a heatmap of informal settlements. The maps will enable SJC researchers to identify the evolution and transition of informal settlements hot spots. This knowledge will contribute to SJC’s community workshops which aim to raise residents’ awareness of their housing rights. The maps will also add on the scant of spatial analysis of Khayelitsha. Given the last regional census was conducted around a decade ago, this analysis will renew the knowledge of the spatial distribution and density change of informal settlements over the past 5 years.
 
-# 3: Integrating court case information into a city-wide map
-
-With the addresses and related information scrapped through court cases, a geodatabase will be built which will contribute to historical eviction cases repository. Spatial analysis tailored to specific legal or research purposes can be achieved using this geodatabase. It can be passed to NGOs with GIS specialists for online showcasing and future updating. 
-
-# 4: Eviction Tracking and Monitoring System
+# 3: Eviction Tracking and Monitoring System
 
 ## Data Capture: Initial Report / Remote Capture
 This is new information that the system will attempt to generate.
@@ -63,6 +59,7 @@ This is new information that the system will attempt to generate.
 ### Fields
 
 * Community Name
+** Test
 * Were you removed or are you under threat of removal?
 * Were you served any paper work?
 * From whom?
@@ -145,7 +142,7 @@ This is new information that the system will attempt to generate.
 * Injuries/resistance
 * Verbal consent / script / guide
 
-# 5. Handoff and training for communities and NGOs 
+# 4. Handoff and training for communities and NGOs 
 This is the final phase which aims to enhance project sustainability.
 
 {INSERT LINK TO VIDEOS AND GUIDES HERE}
