@@ -59,7 +59,7 @@ This is new information that the system will attempt to generate.
 ### Fields
 
 * Community Name
-** Test
+    * Test
 * Were you removed or are you under threat of removal?
 * Were you served any paper work?
 * From whom?
