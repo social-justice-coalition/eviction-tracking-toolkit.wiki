@@ -58,6 +58,23 @@ This is new information that the system will attempt to generate.
 
 ### Fields
 
+#### Reporting Questions
+* Name
+* Date
+* Phone number for follow-up (Required)
+* Description of Incident
+* Image(s) related to the eviction or officers on site
+* Location 
+* Eviction Status
+    * Under Threat of Eviction (future)
+    * Eviction in Progress (present)
+    * Already Removed (past)
+    * Resolved (Not evicted)
+* Name of Community
+* Estimated Number of People Impacted
+* Officer Identifying Information (license plate # of vehicle(s) on-site, officer name, etc.)
+* Names and contacts to follow up with
+
 #### Follow-Up Survey Questions
 * Community Name
 * Name, Surname (Head of Household)
