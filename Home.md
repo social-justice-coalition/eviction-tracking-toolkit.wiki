@@ -7,4 +7,4 @@ Welcome to the eviction-tracking wiki!
 3. finalized
 4. last
 
-[[images/img_1447.jpg]]
+[[images/SJC-APP-DIAGRAM-PHASE-2.png]]
