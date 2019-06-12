@@ -140,6 +140,44 @@ This is new information that the system will attempt to generate.
     * Other
 * Please describe any special persons circumstances not captured above:
 
+#### Expanded Demographic Information (Optional)
+* Where did you live before you moved to this community? Why did you choose to move to this community? 
+* Have you ever experienced an eviction or forced removal before? If yes, please describe: 
+* Race(s)
+    * Black
+    * Coloured
+    * Indian
+    * East Asian
+    * White
+    * Other
+    * Prefer not to say
+* Nationality: 
+* Religion
+    * Atheist
+    * Traditional African Religion
+    * Buddhist
+    * Christian
+    * Hindu
+    * Jewish
+    * Muslim
+    * Other
+    * Prefer not to say
+* Highest Level of Educational Attainment
+    * No Formal Schooling
+    * Primary School
+    * High School
+    * Further Education and Training (FET)
+    * College / Technikan
+    * University 
+    * Other
+    * Prefer not to say
+* Does anyone in the unit identify as LGBTQIA+ (lesbian, gay, bisexual, transgender, intersex, queer, asexual, non-binary, pansexual, or other?)
+    * Yes
+    * No
+    * Prefer not to say
+* Please describe any grants received in the unit (who, who much): 
+
+
 # 4. Handoff and training for communities and NGOs 
 This is the final phase which aims to enhance project sustainability.
 
