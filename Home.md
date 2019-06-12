@@ -6,5 +6,3 @@ Welcome to the eviction-tracking wiki!
 2. be
 3. finalized
 4. last
-
-[[images/SJC-APP-DIAGRAM-PHASE-2.png]]
