@@ -6,3 +6,5 @@ Welcome to the eviction-tracking wiki!
 2. be
 3. finalized
 4. last
+
+[[images/img_1447.jpg]]
