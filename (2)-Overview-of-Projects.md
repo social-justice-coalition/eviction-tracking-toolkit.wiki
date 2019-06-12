@@ -58,7 +58,7 @@ This is new information that the system will attempt to generate.
 
 ### Fields
 
-Follow-Up Survey Questions
+#### Follow-Up Survey Questions
 * Community Name
 * Name, Surname (Head of Household)
 * Eviction Status
@@ -66,93 +66,79 @@ Follow-Up Survey Questions
     * Eviction in progress (present)
     * Already removed (past)
     * Resolved (not evicted)
-    * Description of Eviction or Threat
-    * Household Geolocation
-
-
-* Community Name
-    * Test
-* Were you removed or are you under threat of removal?
-* Were you served any paper work?
-* From whom?
-* Include picture if available
-* If not, what type of document was it? (Interdict, Eviction Notice, Other)
-* Date received
-* Mode of delivery
-* Individuals Impacted
-* Head(s) of Houshold
-* Name (should this be de-identified?) (optional?)
-* ID or SSN
-* Date of Birth
-* Gender
-* Race
-* Martial Status
-* Disability Status (Grants - child, disability, pension, who & how much)
-* Employment Status
-* Monthly Income
-* Other(s) - Number of inhabitants
-* Date of Birth
-* Gender
-* Disability Status
-* Employment Status
-* Contact Info
-* Phone
-* Housing Information
-* What type of structure were you removed from or are you under threat of removal from?
-* If shack, please describe the following:
-* Windows
-* Doors
-* Walls
-* Flooring
-* Furniture
-* Move in Date / Tenure
-* Type of Structure (L-shaped, simple, deluxe)
-* Cost of Structure
-* Were you relocated after this eviction?
-* To where?
-* Did you rebuild your structure after this demolition?
-* Costs incurred
-* Location
-* Previous Residence
-* Removal Information
-* Organization Name
-* Date of Incident
-* Time of Incident
-* Number of people on the ground
-* Vehicle Number
-* Any harm / force / violence
-* Dialogue / description
-* Were you offered alternative housing?
-* Where?
-* Price?
-* Description?
-* Historic Information Capture
-* Why did you decide to take land unlawfully in the first place? / Reason for moving to this place (ie. distance to work, transportation costs, cost of living, other?)
-* Have you ever experienced an eviction or demolition before?
-* By whom?
-* When?
-* Where?
-* Description
-* OR.. Y/N
-* Are you aware of PIE?
-* Where did you first learn of PIE?
-* Did you attempt to exercise your rights under PIE?
-* Have you or your spouse applied to / are you on the housing list?
-* Have you ever been to court about the land where you live?
-* Associated court/case #
-* Have you heard/were you told your home would be demolished?
-* How did you hear about this tool?
-* Do you have anywhere else to go? Will you be made homeless?
-* Quantify how much people lose during the course of an eviction
-* Why did you decide to take land unlawfully in the first place? / Reason for moving to this place
-* Do you know of any other people impacted / structures demolished in the area?
-* Domestic violence
-* What was the home damaged?
-* Scenarios when the eviction happened?
-* Audio upload
-* Who was in the structure when this happened?
-* Injuries/resistance
-* Verbal consent / script / guide
+* Description of Eviction or Threat
+* Household Geolocation
+* Was anyone living in the home at the time of the eviction? (select one)
+    * Yes
+    * No
+* Was someone from your household physically present at the time of the eviction? (select one)
+    * Yes
+    * No
+    * I don’t know
+* If yes, who was home at the time of the eviction?
+* Document(s) Received (select all that apply)
+    * None
+    * Interdict
+    * Eviction Notice (Court Order)
+    * Other
+* Date Document was Received (DD/MM/YYYY)
+* Document Mode of Delivery (select one)
+    * Delivered in-person (by hand)
+    * Dropped off at residence (left, but not in person)
+    * Other
+    * Unknown
+* Was the document read out loud in a language that you understand? (select one)
+    * Yes, it was read out loud in a language I understand
+    * It was read out loud, but not in a language I understand
+    * No, it was not read out loud
+* If document received, what is the date stamped on the document? (DD/MM/YYYY)
+* Date and time of removal (DD/MM/YYY) if known:
+* Please select ALL entities represented on site at the time of removal (select all that apply)
+    * Landlord
+    * Anti-land invasion unit
+    * Sheriff
+    * Police (but no sheriff)
+    * Other
+* How long have you lived/did you live in this home? (select one)
+    * Less than 1 month
+    * 1-5 months
+    * 6-12 months
+    * 1-2 years
+    * 2+ years
+* Please describe any identifying information of the parties present at the time of removal (e.g., badge number, plate number, names, ranks, etc.)
+* Nature of the removal (Please select all that apply)
+    * Innocent people were physically harmed during the removal process
+    * Physical force was used during the removal process
+    * Physical violence was used during the removal process 
+* Head of Household Phone Number
+* Head of Household DOB (DD/MM/YYYY)
+* Number of Adults in Unit
+* Number of Children in Unit
+* Have you or anyone in your household applied to be on the housing list? (select one)
+    * Yes
+    * No
+* If yes, when did they apply to be on the housing list (DD/MM/YYYY)?
+* Monthly Household Income (Combined)
+* Head of Household Gender (select one)
+    * Female
+    * Male
+    * Non-binary
+    * Other
+* Photograph of eviction notice or interdict document
+* Please share any photos of the removal that you have (including photos of the sheriff or other individuals present)
+* Please share any videos of the removal that you have
+* Have you ever been to court about the land where you live? (select one
+    * Yes
+    * No
+* If yes, please provide the case name, case number, or any supporting details:
+* Does anyone in the household have special persons circumstances? (select all that apply)
+    * Pensioner
+    * Minor
+    * Persons living with disabilities
+    * Chronic health condition
+    * Elderly
+    * Other
+* Please describe any special persons circumstances not captured above:
 
 # 4. Handoff and training for communities and NGOs 
 This is the final phase which aims to enhance project sustainability.
