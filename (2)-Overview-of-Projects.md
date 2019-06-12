@@ -58,6 +58,18 @@ This is new information that the system will attempt to generate.
 
 ### Fields
 
+Follow-Up Survey Questions
+* Community Name
+* Name, Surname (Head of Household)
+* Eviction Status
+    * Under threat of eviction (future)
+    * Eviction in progress (present)
+    * Already removed (past)
+    * Resolved (not evicted)
+    * Description of Eviction or Threat
+    * Household Geolocation
+
+
 * Community Name
     * Test
 * Were you removed or are you under threat of removal?
