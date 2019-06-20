@@ -1,7 +1,7 @@
 Welcome to the eviction-tracking wiki!
 
 ### Links 
-* [Evictions SA Ushahidi Deployment](bit.ly/EndEvictions)
+* [Evictions SA Ushahidi Deployment](https://evictions.ushahidi.io/views/map)
 * [Website](SOON.com)
 * [Social Justice Coalition](http://sjc.org.za/)
 * [Ndifuna Ukwazi](http://nu.org.za/)
