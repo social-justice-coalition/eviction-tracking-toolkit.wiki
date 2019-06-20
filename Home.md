@@ -1,5 +1,7 @@
 Welcome to the eviction-tracking wiki!
 
+<iframe width="560" height="315" src="https://evictions.ushahidi.io/views/map" frameborder="0" allowfullscreen></iframe>
+
 ### Links 
 * [Evictions SA Ushahidi Deployment](https://evictions.ushahidi.io/views/map)
 * [Website](SOON.com)
