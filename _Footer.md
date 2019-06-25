@@ -1,1 +1,1 @@
-test
+Citation: "Evictions Tracking Toolkit - South Africa, 2019. Retrieved from: https://github.com/social-justice-coalition/eviction-tracking-toolkit." If using any of code, data, or process, please reference and cite.
