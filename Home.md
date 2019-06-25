@@ -3,10 +3,13 @@ Welcome to the eviction-tracking wiki!
 ### Contact
 
 ### Links 
-* [Evictions SA Ushahidi Deployment](https://evictions.ushahidi.io/views/map)
 * [Website](SOON.com)
+* [Evictions SA Ushahidi Deployment](https://evictions.ushahidi.io/views/map)
 * [Social Justice Coalition](http://sjc.org.za/)
+
+### Contributors
 * [Ndifuna Ukwazi](http://nu.org.za/)
+* [Reclaim the City](http://reclaimthecity.org.za/)
 * [OpenUpSA](https://openup.org.za/)
 
 ## Table of Contents:
